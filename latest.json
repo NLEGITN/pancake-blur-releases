@@ -1,0 +1,19 @@
+{
+ "app": "PancakeBlur",
+ "name": "Pancake Blur",
+ "version": "7.1.1",
+ "date": "2026-12-18",
+ "notes": [
+  "7.1.1: The app now tells you when a new version is out, and ⬆ Update installs it for you."
+ ],
+ "runtime": {
+  "python": "fd608397b5916950",
+  "ffmpeg": "4b215f5b07a0341b",
+  "shell": "658fad82bcf7789f"
+ },
+ "update": {
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.1/Pancake-Blur-7.1.1-update.zip",
+  "size": 1520809,
+  "sha256": "af2f48855d6dcb531bda9d67bf79c85bce108dd17de114e4283e41eac0e1bd7d"
+ }
+}
