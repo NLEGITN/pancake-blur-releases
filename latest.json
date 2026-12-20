@@ -2,9 +2,9 @@
  "app": "PancakeBlur",
  "name": "Pancake Blur",
  "version": "7.2.0",
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "notes": [
-  "7.2: ✂ Cut out a character: draw around it, keys on the first / middle / last frame, 🎯 the app follows it in between, everything else see-through.",
+  "7.2: ✂ Cut out or mask anything (draw, 🖌 paint, ✒ pen, box, oval): line it up on the first and last frame, one button works out the in-between, everything else see-through.",
   "📦 Bake just the character as a see-through video and ➕ put it over any other scene.",
   "⧉ Copy a clip up, down, left or right (Ctrl+Alt+arrows), ⇋ ⇅ flips, 🌗 negative.",
   "✂ Adjust clip: ⟷ make your edit any length, 🎲 scatter the slices over it."
@@ -16,7 +16,7 @@
  },
  "update": {
   "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.2.0/Pancake-Blur-7.2.0-update.zip",
-  "size": 1555951,
-  "sha256": "abb83ad00cf72dcde14e84b2911716761fd36c851c2569d7a4066f412fba6fc6"
+  "size": 1560417,
+  "sha256": "25161d90405e066db3138edffdfda52f5f6e7aa4296fabf54d7f015345d58ed7"
  }
 }
