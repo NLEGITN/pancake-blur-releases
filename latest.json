@@ -1,13 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.2.0",
- "date": "2026-12-19",
+ "version": "7.3.0",
+ "date": "2026-12-20",
  "notes": [
-  "7.2: ✂ Cut out a character: draw around it, keys on the first / middle / last frame, 🎯 the app follows it in between, everything else see-through.",
-  "📦 Bake just the character as a see-through video and ➕ put it over any other scene.",
-  "⧉ Copy a clip up, down, left or right (Ctrl+Alt+arrows), ⇋ ⇅ flips, 🌗 negative.",
-  "✂ Adjust clip: ⟷ make your edit any length, 🎲 scatter the slices over it."
+  "7.3: ⇔ Roll the cut: hover the line between two clips and drag it. One clip gets shorter, the next one longer, nothing else moves.",
+  "While you drag, a window shows the last frame on the left and the first frame on the right.",
+  "Works in ✂ Adjust clip → 🎬 Your edit too. Help → Roll the cut between two clips, plus a new Beginner lesson."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -15,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.2.0/Pancake-Blur-7.2.0-update.zip",
-  "size": 1555951,
-  "sha256": "abb83ad00cf72dcde14e84b2911716761fd36c851c2569d7a4066f412fba6fc6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.3.0/Pancake-Blur-7.3.0-update.zip",
+  "size": 1564402,
+  "sha256": "6f09ce3ec545b3c7f9e1264aedff234950ec51ae13c05a58f9d90d0e3d76509e"
  }
 }
