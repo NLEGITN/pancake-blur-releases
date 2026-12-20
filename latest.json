@@ -1,10 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.4.0",
+ "date": "2026-12-20",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.4: 🎨 Layer styles on 🎞 Layer clips: press 🎨 Style at the right of a picked layer clip (or Ctrl+Shift+L).",
+  "Blend modes (Multiply, Screen, Overlay, Soft light, Dodge, Burn…), opacity in 1 % steps, blur, outer glow and quick looks like ✨ Mystic and 👻 Ghost.",
+  "🖌 Paint (B): faint, grainy, tapered brush strokes that build up and slowly fade the layer away over time. Help → Layer styles, plus a new lesson."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.4.0/Pancake-Blur-7.4.0-update.zip",
+  "size": 1590023,
+  "sha256": "b7273a01c0ea67cd10ea8314cd4a1bfca7c70d7a01b24606c48a29442316cd34"
  }
 }
