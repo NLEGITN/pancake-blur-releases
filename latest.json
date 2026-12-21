@@ -1,10 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.6.0",
+ "date": "2026-12-21",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.6: 🎬 Pro edit. After ✂ S or a Blade cut the new piece is picked: drag it right away (dragging a picked piece works in Blade too).",
+  "⬆ Drag a Master clip UP onto a 🎞 Layer row to put it over other clips (a gap stays; Alt = copy). 🧲 Clips stick to clip edges, layer edges, the playhead and pull onto the END of the video; ⇥ To end / Alt+End.",
+  "👁 / 🔊 on every clip (Shift+E picture, Shift+M sound, Alt+click = both) and on the Gameplay, Game audio and every Layer row. Help → Pro edit, plus a lesson."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.6.0/Pancake-Blur-7.6.0-update.zip",
+  "size": 1612581,
+  "sha256": "40d444ef555b5fc6c76414a50eb2966f2e52d800e27ae0d1aeb15a61c84efe88"
  }
 }
