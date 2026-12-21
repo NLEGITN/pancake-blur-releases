@@ -1,12 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.7.0",
+ "version": "7.8.0",
  "date": "2026-12-21",
  "notes": [
-  "7.7: Right-click a clip → ⬆ Export as a video now has 💾 My PC: save it as one video on your PC without uploading (📂 shows the file).",
-  "🔒 Private switch (on by default): YouTube uploads as Private (change title, description and who can see it in YouTube Studio); TikTok posts as Only me (change it in the TikTok app later).",
-  "If TikTok can't post as Only me it goes to your TikTok inbox instead, and a refused post offers 📥 Inbox instead."
+  "7.8: 🎵 Audio clips. Songs, sound effects, voice-overs and sounds from your PC are now their own clips on the timeline: drag them anywhere, trim, slice (S), copy, fade and delete them like video.",
+  "🎵 Add audio picks files, or drag them from your PC onto the timeline. Each track has its own 🔊.",
+  "Fixed: added songs, sounds and voice-overs were silent in the preview. Now you hear them while you edit."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -14,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.7.0/Pancake-Blur-7.7.0-update.zip",
-  "size": 1614705,
-  "sha256": "36f00630e67754a521986891e2de5ab95bc38badfe9b19115199c02291989e20"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.8.0/Pancake-Blur-7.8.0-update.zip",
+  "size": 1631099,
+  "sha256": "724f8d06594faa59c1edc9ea3da4b488b658255663299e773af330939f5e9f18"
  }
 }
