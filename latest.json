@@ -1,12 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.6.0",
+ "version": "7.7.0",
  "date": "2026-12-21",
  "notes": [
-  "7.6: 🎬 Pro edit. After ✂ S or a Blade cut the new piece is picked: drag it right away (dragging a picked piece works in Blade too).",
-  "⬆ Drag a Master clip UP onto a 🎞 Layer row to put it over other clips (a gap stays; Alt = copy). 🧲 Clips stick to clip edges, layer edges, the playhead and pull onto the END of the video; ⇥ To end / Alt+End.",
-  "👁 / 🔊 on every clip (Shift+E picture, Shift+M sound, Alt+click = both) and on the Gameplay, Game audio and every Layer row. Help → Pro edit, plus a lesson."
+  "7.7: Right-click a clip → ⬆ Export as a video now has 💾 My PC: save it as one video on your PC without uploading (📂 shows the file).",
+  "🔒 Private switch (on by default): YouTube uploads as Private (change title, description and who can see it in YouTube Studio); TikTok posts as Only me (change it in the TikTok app later).",
+  "If TikTok can't post as Only me it goes to your TikTok inbox instead, and a refused post offers 📥 Inbox instead."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -14,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.6.0/Pancake-Blur-7.6.0-update.zip",
-  "size": 1612581,
-  "sha256": "40d444ef555b5fc6c76414a50eb2966f2e52d800e27ae0d1aeb15a61c84efe88"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.7.0/Pancake-Blur-7.7.0-update.zip",
+  "size": 1614705,
+  "sha256": "36f00630e67754a521986891e2de5ab95bc38badfe9b19115199c02291989e20"
  }
 }
