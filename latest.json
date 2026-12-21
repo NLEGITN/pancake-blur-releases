@@ -1,12 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.4.0",
- "date": "2026-12-20",
+ "version": "7.5.0",
+ "date": "2026-12-21",
  "notes": [
-  "7.4: 🎨 Layer styles on 🎞 Layer clips: press 🎨 Style at the right of a picked layer clip (or Ctrl+Shift+L).",
-  "Blend modes (Multiply, Screen, Overlay, Soft light, Dodge, Burn…), opacity in 1 % steps, blur, outer glow and quick looks like ✨ Mystic and 👻 Ghost.",
-  "🖌 Paint (B): faint, grainy, tapered brush strokes that build up and slowly fade the layer away over time. Help → Layer styles, plus a new lesson."
+  "7.5: ⬆ Right-click a clip (or the clips you picked) → Export as a video → ▶ YouTube / ♪ TikTok (or Alt+U).",
+  "A small window with a made-for-you title and #hashtags; ⬆ Export + upload makes ONE video in the pancake look, saves it in today's folder and uploads it.",
+  "Side-by-side Master clips export that stretch of the Master as you see it; layer clips export the part they cover. Help → Right-click → Export, plus a lesson step."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -14,8 +14,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.4.0/Pancake-Blur-7.4.0-update.zip",
-  "size": 1590023,
-  "sha256": "b7273a01c0ea67cd10ea8314cd4a1bfca7c70d7a01b24606c48a29442316cd34"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.5.0/Pancake-Blur-7.5.0-update.zip",
+  "size": 1600453,
+  "sha256": "d033da6d973f24e4bc4a42f4e0eddf8a2367c36b9a9445268383146a8d4627f0"
  }
 }
