@@ -1,10 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.9.0",
+ "date": "2026-12-22",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.9: ⊕ Merge clips by right-click. Pick clips (Ctrl+click), right-click, ⊕ Merge: they become one light purple clip. Right-click it, ⊘ Unmerge: your original clips are back.",
+  "Works on the Master, Layer rows, working timelines and Audio tracks, also after saving, moving, slicing or copying the merged clip.",
+  "7.8.1: 🏷 GTA 6 videos always start with #GTA6 #GrandtheftAuto6, then the hashtags that match the clip.",
+  "7.8: 🎵 Audio clips. Songs, sound effects, voice-overs and sounds from your PC are their own clips on the timeline."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +15,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.9.0/Pancake-Blur-7.9.0-update.zip",
+  "size": 1646787,
+  "sha256": "cdd0578c285ec68532a4c1d521c38bb17413da7f2d4049d7ece59e34039ddef4"
  }
 }
