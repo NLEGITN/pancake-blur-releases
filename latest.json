@@ -1,9 +1,11 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.8.0",
- "date": "2026-12-21",
+ "version": "7.8.1",
+ "date": "2026-12-22",
  "notes": [
+  "7.8.1: 🏷 GTA 6 videos always start with #GTA6 #GrandtheftAuto6, then the hashtags that match the clip. In every video, file name and upload.",
+  "The app reads the game from the file or folder name, or from the new 🏷 Game box in Quick mode, on each video and in the export window.",
   "7.8: 🎵 Audio clips. Songs, sound effects, voice-overs and sounds from your PC are now their own clips on the timeline: drag them anywhere, trim, slice (S), copy, fade and delete them like video.",
   "🎵 Add audio picks files, or drag them from your PC onto the timeline. Each track has its own 🔊.",
   "Fixed: added songs, sounds and voice-overs were silent in the preview. Now you hear them while you edit."
@@ -14,8 +16,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.8.0/Pancake-Blur-7.8.0-update.zip",
-  "size": 1631099,
-  "sha256": "724f8d06594faa59c1edc9ea3da4b488b658255663299e773af330939f5e9f18"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.8.1/Pancake-Blur-7.8.1-update.zip",
+  "size": 1634748,
+  "sha256": "ec0801e5b5009e207333fb7d944661526966f816b65a2e6c0c5a507f791fed7d"
  }
 }
