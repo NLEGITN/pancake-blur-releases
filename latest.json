@@ -1,15 +1,16 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.12.0",
+ "version": "7.13.0",
  "date": "2026-12-23",
  "notes": [
+  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. In the morning, watch the finished videos and press Keep or No.",
+  "Nothing is uploaded in the night. Upload sends only videos you kept, when you press it.",
+  "One bad recording doesn't stop the rest, and it carries on after a restart. Leave the PC on and plugged in.",
   "7.12: 📈 My views: the app reads the views of your YouTube and TikTok videos and learns which clips, lengths and titles do best.",
   "It says how sure it is (✅ Clear or 🌱 Early hint) and only leans a little towards what works.",
   "Press 📈 at the top. Switch it off or delete the numbers any time. They stay on your PC.",
-  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once.",
-  "7.10: Pick several clips (or tick several Videos tab cards or 📅 My days videos), right-click, and save or upload them all at once.",
-  "7.9: ⊕ Merge clips by right-click, ⊘ Unmerge brings your original clips back."
+  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -17,8 +18,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.12.0/Pancake-Blur-7.12.0-update.zip",
-  "size": 1679295,
-  "sha256": "82e00b0176de807bc97fa16fadcb7e044b6297011eb8c7b897dc71340094cedb"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.13.0/Pancake-Blur-7.13.0-update.zip",
+  "size": 1707464,
+  "sha256": "a3b590c4810cf5517f2f86ef49e5a1872f5ce87da9ba4f3dc742905a09f030d0"
  }
 }
