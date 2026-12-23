@@ -1,12 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.16.0",
+ "version": "7.17.0",
  "date": "2026-12-23",
  "notes": [
+  "7.17: 🎓 A lesson for every feature: 22 new hands-on lessons, from the keyboard keys to green screen, ✂ Adjust clip and connecting YouTube and TikTok.",
+  "Your stars and finished levels stay. New lessons get a NEW tag, and you can search for a lesson.",
   "7.16: ♾️ Overnight, as many as possible: a video of every moment worth posting, and the best ones of the whole night are made first.",
-  "In the morning press Go through them: K keeps, N is no. Or keep the best 10 in one press.",
-  "More different titles when many videos show the same kind of thing.",
   "7.15: 👁 Watch the gameplay: Find my clips can look at the picture and spots crashes, explosions, police and funny moments by sight.",
   "7.14: 🌍 Captions in other languages: press 🌍 on a video for a Spanish, Portuguese or other version.",
   "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. Nothing is uploaded without you."
@@ -17,8 +17,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.16.0/Pancake-Blur-7.16.0-update.zip",
-  "size": 1905802,
-  "sha256": "4d68c6f215da5de83b6a3d93715fcba531d26fb329a740f598f97906ebd1ceaf"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.17.0/Pancake-Blur-7.17.0-update.zip",
+  "size": 1924268,
+  "sha256": "c1343d0569cfea771ca3d2d706914b1ba08158c81afd3b2e5d79e0ffcaecff4b"
  }
 }
