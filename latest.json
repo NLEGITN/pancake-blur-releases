@@ -1,13 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.9.0",
- "date": "2026-12-22",
+ "version": "7.10.0",
+ "date": "2026-12-23",
  "notes": [
+  "7.10: Pick several clips (or tick several Videos tab cards or 📅 My days videos), right-click, and save or upload them all at once: each goes as its own video with its own title and #hashtags.",
+  "🎞 N videos / 🔗 1 video switch: separate videos (default) or one joined video, like before.",
+  "🔒 Private still applies to every upload; GTA 6 videos still start with #GTA6 #GrandtheftAuto6. Nothing is sent until you press the button.",
   "7.9: ⊕ Merge clips by right-click. Pick clips (Ctrl+click), right-click, ⊕ Merge: they become one light purple clip. Right-click it, ⊘ Unmerge: your original clips are back.",
-  "Works on the Master, Layer rows, working timelines and Audio tracks, also after saving, moving, slicing or copying the merged clip.",
-  "7.8.1: 🏷 GTA 6 videos always start with #GTA6 #GrandtheftAuto6, then the hashtags that match the clip.",
-  "7.8: 🎵 Audio clips. Songs, sound effects, voice-overs and sounds from your PC are their own clips on the timeline."
+  "7.8.1: 🏷 GTA 6 videos always start with #GTA6 #GrandtheftAuto6, then the hashtags that match the clip."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -15,8 +16,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.9.0/Pancake-Blur-7.9.0-update.zip",
-  "size": 1646787,
-  "sha256": "cdd0578c285ec68532a4c1d521c38bb17413da7f2d4049d7ece59e34039ddef4"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.10.0/Pancake-Blur-7.10.0-update.zip",
+  "size": 1652795,
+  "sha256": "72ab5911c87bdb7e3e9826ea6bb480a459425d9708886b427d20749361fa076d"
  }
 }
