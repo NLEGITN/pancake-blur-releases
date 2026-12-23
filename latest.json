@@ -4,7 +4,7 @@
  "version": "7.17.0",
  "date": "2026-12-23",
  "notes": [
-  "7.17: 🎓 A lesson for every feature: 22 new hands-on lessons, from the keyboard keys to green screen, ✂ Adjust clip and connecting YouTube and TikTok.",
+  "7.17: 🎓 A lesson for every feature: 23 new hands-on lessons, from the keyboard keys to green screen, ✂ Adjust clip and connecting YouTube and TikTok.",
   "Your stars and finished levels stay. New lessons get a NEW tag, and you can search for a lesson.",
   "7.16: ♾️ Overnight, as many as possible: a video of every moment worth posting, and the best ones of the whole night are made first.",
   "7.15: 👁 Watch the gameplay: Find my clips can look at the picture and spots crashes, explosions, police and funny moments by sight.",
@@ -18,7 +18,7 @@
  },
  "update": {
   "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.17.0/Pancake-Blur-7.17.0-update.zip",
-  "size": 1924288,
-  "sha256": "ee49ce39da12cc6f5184853d247f090f3d3b0f253881d466f6013819f5d2c17c"
+  "size": 1925162,
+  "sha256": "a68acf3793cb578e402809eb998ad3c93770717b937d4bdb4843fb0e01cfdc78"
  }
 }
