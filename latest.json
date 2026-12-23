@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.18.0",
+ "version": "7.19.0",
  "date": "2026-12-23",
  "notes": [
+  "7.19: 🥊 Mortal Kombat 1. Find my clips, New video, Quick mode and Overnight now cut out every fight intro, fatality, brutality and combo, each from its real start to its real end.",
+  "The app sees by itself when a recording is Mortal Kombat 1, even when the file name doesn't say so. Titles use the fighters' names and what they say, read from the screen.",
+  "Combos start at 5 hits and only yours (the fighter on the left). Change both in the 🥊 box.",
   "7.18: 🤩 Funniest, scariest, most interesting. Find my clips, Quick mode and Overnight now weigh what is seen, heard and said together, so they miss fewer good moments and bring fewer dull ones.",
   "🗣 Press Get it next to \"Understand what's said\" once (up to 2.8 GB) and the scan finds funny and scary lines from you, your friends and the game's characters.",
   "Clips it is less sure about say \"not sure\". It is a good guess, not perfect.",
@@ -13,9 +16,7 @@
   "It spots crashes, explosions, police and people sent flying, and names each clip after what it saw. New kind: 🧨 Explosions.",
   "Press Get it once in 🔎 Find my clips (224 MB). It runs on your PC. The first scan of a recording takes longer. It is a good guess, not perfect.",
   "7.14: 🌍 Captions in other languages. Press 🌍 on a video to get the same video with captions and title in Spanish, Portuguese and 11 more. Your voice stays.",
-  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. In the morning, watch the finished videos and press Keep or No.",
-  "7.12: 📈 My views: the app reads the views of your YouTube and TikTok videos and learns which clips, lengths and titles do best.",
-  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once."
+  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. In the morning, watch the finished videos and press Keep or No."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -23,8 +24,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.18.0/Pancake-Blur-7.18.0-update.zip",
-  "size": 1961653,
-  "sha256": "7037cde5e1722f6db13bfb2b3ef97175593f81099fcce4bf4c9f472ed0543dae"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.19.0/Pancake-Blur-7.19.0-update.zip",
+  "size": 1998060,
+  "sha256": "af01bce08dccf3866146881cf9bfc0688f26bda24c40f6e58687d63579f9457d"
  }
 }
