@@ -1,10 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.11.0",
+ "date": "2026-12-23",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once.",
+  "The lighter preview copy is made quietly in the background. Exports still use your original recording.",
+  "⚡ Quick mode: a video dropped on the app window is used where it is, not copied first.",
+  "7.10: Pick several clips (or tick several Videos tab cards or 📅 My days videos), right-click, and save or upload them all at once.",
+  "7.9: ⊕ Merge clips by right-click, ⊘ Unmerge brings your original clips back."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +16,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.11.0/Pancake-Blur-7.11.0-update.zip",
+  "size": 1659630,
+  "sha256": "8cde2167db4aff9170d5e1fef4523c906548e07d3436f887e61fbddc808bab1f"
  }
 }
