@@ -1,0 +1,16 @@
+name: eyes-windows
+on:
+  push:
+    branches: ['claude/project-thread-dipvlp']
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: python wintest/run.py
+        env:
+          PANCAKE_EYES_URL: https://raw.githubusercontent.com/${{ github.repository }}/${{ github.sha }}/eyes/
+          PYTHONIOENCODING: utf-8
