@@ -1,0 +1,11 @@
+name: temporary windows check
+on: {push: {branches: [claude/project-thread-pbiwzo]}}
+jobs:
+  t:
+    strategy: {fail-fast: false, matrix: {os: [windows-2022, windows-2025]}}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: wintest}
+      - run: pip install pillow && python wintest/t.py
