@@ -1,10 +1,16 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.14.0",
+ "date": "2026-12-23",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.14: 🌍 Captions in other languages. Press 🌍 on a video to get the same video with captions and title in Spanish, Portuguese and 11 more. Your voice stays.",
+  "The translator runs on your PC and is free. It downloads once (about 2.7 GB), only when you press the button.",
+  "It can make mistakes: the blue ↩ line shows what each line says, back in English. Type over any line.",
+  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. In the morning, watch the finished videos and press Keep or No.",
+  "Nothing is uploaded in the night. Upload sends only videos you kept, when you press it.",
+  "7.12: 📈 My views: the app reads the views of your YouTube and TikTok videos and learns which clips, lengths and titles do best.",
+  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +18,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.14.0/Pancake-Blur-7.14.0-update.zip",
+  "size": 1733304,
+  "sha256": "bb23b21e5e0a65ee9254b1cc66033088ba5768427b6bd369c442814aeee8353f"
  }
 }
