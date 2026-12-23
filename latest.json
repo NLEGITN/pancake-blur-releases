@@ -1,16 +1,15 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.15.0",
+ "version": "7.16.0",
  "date": "2026-12-23",
  "notes": [
-  "7.15: 👁 Watch the gameplay. Find my clips, Quick mode and Overnight can now look at the picture, not only listen.",
-  "It spots crashes, explosions, police and people sent flying, and names each clip after what it saw. New kind: 🧨 Explosions.",
-  "Press Get it once in 🔎 Find my clips (224 MB). It runs on your PC. The first scan of a recording takes longer. It is a good guess, not perfect.",
-  "7.14: 🌍 Captions in other languages. Press 🌍 on a video to get the same video with captions and title in Spanish, Portuguese and 11 more. Your voice stays.",
-  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. In the morning, watch the finished videos and press Keep or No.",
-  "7.12: 📈 My views: the app reads the views of your YouTube and TikTok videos and learns which clips, lengths and titles do best.",
-  "7.11: ⚡ Instant clips. A PS5 recording you add is ready to play, cut and scrub right away, also a 20-30 minute one and several at once."
+  "7.16: ♾️ Overnight, as many as possible: a video of every moment worth posting, and the best ones of the whole night are made first.",
+  "In the morning press Go through them: K keeps, N is no. Or keep the best 10 in one press.",
+  "More different titles when many videos show the same kind of thing.",
+  "7.15: 👁 Watch the gameplay: Find my clips can look at the picture and spots crashes, explosions, police and funny moments by sight.",
+  "7.14: 🌍 Captions in other languages: press 🌍 on a video for a Spanish, Portuguese or other version.",
+  "7.13: 🌙 Overnight: drop in a pile of recordings, press Start, go to bed. Nothing is uploaded without you."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -18,8 +17,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.15.0/Pancake-Blur-7.15.0-update.zip",
-  "size": 1902547,
-  "sha256": "51d9d3924dc38bf3566a4fbeadc63fed5ba5b8c32daecf8ddeb764445ced77f2"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.16.0/Pancake-Blur-7.16.0-update.zip",
+  "size": 1905802,
+  "sha256": "4d68c6f215da5de83b6a3d93715fcba531d26fb329a740f598f97906ebd1ceaf"
  }
 }
