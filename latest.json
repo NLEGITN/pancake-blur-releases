@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.21.0",
+ "version": "7.22.0",
  "date": "2026-12-24",
  "notes": [
+  "7.22: 🔀 Drag a clip onto another to join them. Hold it over the FRONT or END of a clip on the Master and let go: they join with a fade.",
+  "A small bar then lets you pick 🔀 Crossfade, 🌇 Fade out, 🌅 Fade in or ⬛ Through black, and how long it lasts. The app remembers it.",
+  "🧲 Move the mouse off the clip, or onto its No fade strip, and it snaps on edge to edge with no transition.",
   "7.21: ▲ Shape and 🖍 Ink. Put a triangle, star, arrow or your own picture on a layer, and the rock, road or water under it shows inside its colour. Press ▲ Shape above the timeline.",
   "🎨 Style has 9 new blends: Ink, Vivid light, Linear light, Pin light, Hard mix, Subtract, Divide, Colour only and Brightness only. Press ◀ ▶ to flip through them. Fine grain too.",
   "✂ Masks and styles stay with a layer clip when you move it down to the gameplay row and back up. The new blends also work in 🎭 layer masks.",
@@ -28,8 +31,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.21.0/Pancake-Blur-7.21.0-update.zip",
-  "size": 2031589,
-  "sha256": "6d8f22b6ce5ec522f0d18df030eb35390b2f1afb247c561b20372de5b8565426"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.22.0/Pancake-Blur-7.22.0-update.zip",
+  "size": 2041862,
+  "sha256": "c3740e0f9a980903e99e34c05624fe00ef16672ac3989477e20b89ad4279e3d0"
  }
 }
