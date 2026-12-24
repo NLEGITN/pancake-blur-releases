@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.25.0",
+ "version": "7.26.0",
  "date": "2026-12-24",
  "notes": [
+  "7.26: 🔗 Connecting YouTube and TikTok, one click at a time. Open Publish and press Set up YouTube or Set up TikTok. Each step is one thing to do, with a picture of the button to press.",
+  "A small window stays on top of your browser, so you always see what comes next. Stop any time: the button then says Carry on.",
+  "The app finds Google's key file by itself, signs you in through your normal browser, and tells you exactly what is missing if something doesn't work.",
+  "YouTube now takes 6 small steps, and Google no longer signs you out every 7 days.",
   "7.25: 🥞 Stack 50 layers and more, like in Photoshop. Press 🥞 Layers above the timeline: a list with drag to reorder, 👁 hide, 🔒 lock, 📁 folders, and blend and opacity for many layers at once.",
   "Press ＋ in that list to stack many clips in one go. Rest the mouse on a blend to see it on the video before you click.",
   "Playing and saving stay fast with 50 layers. A green line on the time ruler means ready to play. Saved videos now have every layer (before, layers past the 24th were left out).",
@@ -39,8 +43,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.25.0/Pancake-Blur-7.25.0-update.zip",
-  "size": 6529208,
-  "sha256": "6191328dd074b2a471b87a90c279e44db0d71c656bcfc88969729180eb44d24d"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.26.0/Pancake-Blur-7.26.0-update.zip",
+  "size": 6615815,
+  "sha256": "1e685d692a7c4dabb3a84d3514bb81963b3611be577ca5b4076572bde4743c41"
  }
 }
