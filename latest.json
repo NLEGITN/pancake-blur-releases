@@ -1,10 +1,41 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.1.2",
- "date": "2026-12-18",
+ "version": "7.26.0",
+ "date": "2026-12-24",
  "notes": [
-  "7.1.2: Updates now come straight from your GitHub page. Click ⬆ Update and it installs by itself."
+  "7.26: 🔗 Connecting YouTube and TikTok, one click at a time. Open Publish and press Set up YouTube or Set up TikTok. Each step is one thing to do, with a picture of the button to press.",
+  "A small window stays on top of your browser, so you always see what comes next. Stop any time: the button then says Carry on.",
+  "The app finds Google's key file by itself, signs you in through your normal browser, and tells you exactly what is missing if something doesn't work.",
+  "YouTube now takes 6 small steps, and Google no longer signs you out every 7 days.",
+  "7.25: 🥞 Stack 50 layers and more, like in Photoshop. Press 🥞 Layers above the timeline: a list with drag to reorder, 👁 hide, 🔒 lock, 📁 folders, and blend and opacity for many layers at once.",
+  "Press ＋ in that list to stack many clips in one go. Rest the mouse on a blend to see it on the video before you click.",
+  "Playing and saving stay fast with 50 layers. A green line on the time ruler means ready to play. Saved videos now have every layer (before, layers past the 24th were left out).",
+  "7.24: 🌐 Language and style. Press 🌐 at the top (or 🌐 Language and style in Quick mode) and pick one of 14 languages for the whole app.",
+  "Pick one of 10 styles too: Pancake, Ocean, Neon purple, Toxic green, Blood red, Hot pink, Sunset, Ice, Graphite or the bright Daylight. Or choose your own main colour.",
+  "It changes right away, is remembered, and never touches your videos. English and Pancake bring everything back.",
+  "7.23: 🔗 After you drop a clip on another one's FRONT or END, a slider sets how quickly it fades, from Fast to Slow. ▶ plays just that spot.",
+  "The clips stay attached with a yellow mark and move together. Click the 🔗 to change the fade, or press ✂ Detach to make it its own clip again.",
+  "7.22: 🔀 Drag a clip onto another to join them. Hold it over the FRONT or END of a clip on the Master and let go: they join with a fade.",
+  "A small bar then lets you pick 🔀 Crossfade, 🌇 Fade out, 🌅 Fade in or ⬛ Through black, and how long it lasts. The app remembers it.",
+  "🧲 Move the mouse off the clip, or onto its No fade strip, and it snaps on edge to edge with no transition.",
+  "7.21: ▲ Shape and 🖍 Ink. Put a triangle, star, arrow or your own picture on a layer, and the rock, road or water under it shows inside its colour. Press ▲ Shape above the timeline.",
+  "🎨 Style has 9 new blends: Ink, Vivid light, Linear light, Pin light, Hard mix, Subtract, Divide, Colour only and Brightness only. Press ◀ ▶ to flip through them. Fine grain too.",
+  "✂ Masks and styles stay with a layer clip when you move it down to the gameplay row and back up. The new blends also work in 🎭 layer masks.",
+  "Exporting blended layers is about twice as fast, and the colours match the preview.",
+  "7.20: ✏ Text on top. Change the words, size, place, look and colour of the text at the top of any video: press ✏ in Quick mode, the Videos tab or Overnight, and drag it where you want it.",
+  "👊 Mortal Kombat intros now come out like your own: straight in on the faces, out at the cut, nothing written on top, soft grey blur. 🪝 Text on top in the 🥊 box brings the text back.",
+  "7.19: 🥊 Mortal Kombat 1. Find my clips, New video, Quick mode and Overnight now cut out every fight intro, fatality, brutality and combo, each from its real start to its real end.",
+  "The app sees by itself when a recording is Mortal Kombat 1, even when the file name doesn't say so. Titles use the fighters' names and what they say, read from the screen.",
+  "Combos start at 5 hits and only yours (the fighter on the left). Change both in the 🥊 box.",
+  "7.18: 🤩 Funniest, scariest, most interesting. Find my clips, Quick mode and Overnight now weigh what is seen, heard and said together, so they miss fewer good moments and bring fewer dull ones.",
+  "🗣 Press Get it next to \"Understand what's said\" once (up to 2.8 GB) and the scan finds funny and scary lines from you, your friends and the game's characters.",
+  "Clips it is less sure about say \"not sure\". It is a good guess, not perfect.",
+  "7.17: 🎓 A lesson for every feature: 23 new hands-on lessons, and you can search them.",
+  "7.16: ♾️ Overnight, as many as possible: a video of every moment worth posting, the best ones first.",
+  "7.15: 👁 Watch the gameplay. Find my clips, Quick mode and Overnight can now look at the picture, not only listen.",
+  "It spots crashes, explosions, police and people sent flying, and names each clip after what it saw. New kind: 🧨 Explosions.",
+  "Press Get it once in 🔎 Find my clips (224 MB). It runs on your PC. The first scan of a recording takes longer. It is a good guess, not perfect."
  ],
  "runtime": {
   "python": "fd608397b5916950",
@@ -12,8 +43,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.1.2/Pancake-Blur-7.1.2-update.zip",
-  "size": 1520811,
-  "sha256": "ec5a39e39b78fbff7e749f1b2f15720b61559d83b8a44e2fcc2b7cd638558bb6"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.26.0/Pancake-Blur-7.26.0-update.zip",
+  "size": 6615815,
+  "sha256": "1e685d692a7c4dabb3a84d3514bb81963b3611be577ca5b4076572bde4743c41"
  }
 }
