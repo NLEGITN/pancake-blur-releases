@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.24.0",
+ "version": "7.25.0",
  "date": "2026-12-24",
  "notes": [
+  "7.25: 🥞 Stack 50 layers and more, like in Photoshop. Press 🥞 Layers above the timeline: a list with drag to reorder, 👁 hide, 🔒 lock, 📁 folders, and blend and opacity for many layers at once.",
+  "Press ＋ in that list to stack many clips in one go. Rest the mouse on a blend to see it on the video before you click.",
+  "Playing and saving stay fast with 50 layers. A green line on the time ruler means ready to play. Saved videos now have every layer (before, layers past the 24th were left out).",
   "7.24: 🌐 Language and style. Press 🌐 at the top (or 🌐 Language and style in Quick mode) and pick one of 14 languages for the whole app.",
   "Pick one of 10 styles too: Pancake, Ocean, Neon purple, Toxic green, Blood red, Hot pink, Sunset, Ice, Graphite or the bright Daylight. Or choose your own main colour.",
   "It changes right away, is remembered, and never touches your videos. English and Pancake bring everything back.",
@@ -36,8 +39,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.24.0/Pancake-Blur-7.24.0-update.zip",
-  "size": 6485237,
-  "sha256": "6e4f5a133089c3c3f0777b9bfdde2dc3011f870081543666eb06d4f4e568c2ed"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.25.0/Pancake-Blur-7.25.0-update.zip",
+  "size": 6529208,
+  "sha256": "6191328dd074b2a471b87a90c279e44db0d71c656bcfc88969729180eb44d24d"
  }
 }
