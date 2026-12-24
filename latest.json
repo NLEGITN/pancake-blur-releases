@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.23.0",
+ "version": "7.24.0",
  "date": "2026-12-24",
  "notes": [
+  "7.24: 🌐 Language and style. Press 🌐 at the top (or 🌐 Language and style in Quick mode) and pick one of 14 languages for the whole app.",
+  "Pick one of 10 styles too: Pancake, Ocean, Neon purple, Toxic green, Blood red, Hot pink, Sunset, Ice, Graphite or the bright Daylight. Or choose your own main colour.",
+  "It changes right away, is remembered, and never touches your videos. English and Pancake bring everything back.",
   "7.23: 🔗 After you drop a clip on another one's FRONT or END, a slider sets how quickly it fades, from Fast to Slow. ▶ plays just that spot.",
   "The clips stay attached with a yellow mark and move together. Click the 🔗 to change the fade, or press ✂ Detach to make it its own clip again.",
   "7.22: 🔀 Drag a clip onto another to join them. Hold it over the FRONT or END of a clip on the Master and let go: they join with a fade.",
@@ -33,8 +36,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.23.0/Pancake-Blur-7.23.0-update.zip",
-  "size": 2045357,
-  "sha256": "398e66de2d5ce959abeba10f6d88d2cd35412fba6abbc1cafbe0c6681cdacef7"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.24.0/Pancake-Blur-7.24.0-update.zip",
+  "size": 6485237,
+  "sha256": "6e4f5a133089c3c3f0777b9bfdde2dc3011f870081543666eb06d4f4e568c2ed"
  }
 }
