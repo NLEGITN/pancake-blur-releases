@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.20.0",
- "date": "2026-12-23",
+ "version": "7.21.0",
+ "date": "2026-12-24",
  "notes": [
+  "7.21: ▲ Shape and 🖍 Ink. Put a triangle, star, arrow or your own picture on a layer, and the rock, road or water under it shows inside its colour. Press ▲ Shape above the timeline.",
+  "🎨 Style has 9 new blends: Ink, Vivid light, Linear light, Pin light, Hard mix, Subtract, Divide, Colour only and Brightness only. Press ◀ ▶ to flip through them. Fine grain too.",
+  "✂ Masks and styles stay with a layer clip when you move it down to the gameplay row and back up. The new blends also work in 🎭 layer masks.",
+  "Exporting blended layers is about twice as fast, and the colours match the preview.",
   "7.20: ✏ Text on top. Change the words, size, place, look and colour of the text at the top of any video: press ✏ in Quick mode, the Videos tab or Overnight, and drag it where you want it.",
   "👊 Mortal Kombat intros now come out like your own: straight in on the faces, out at the cut, nothing written on top, soft grey blur. 🪝 Text on top in the 🥊 box brings the text back.",
   "7.19: 🥊 Mortal Kombat 1. Find my clips, New video, Quick mode and Overnight now cut out every fight intro, fatality, brutality and combo, each from its real start to its real end.",
@@ -24,8 +28,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.20.0/Pancake-Blur-7.20.0-update.zip",
-  "size": 2008205,
-  "sha256": "36b74f0e55d612a7aaf4a84140692b3131f6660db82f8c432102062e9e395a8d"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.21.0/Pancake-Blur-7.21.0-update.zip",
+  "size": 2031589,
+  "sha256": "6d8f22b6ce5ec522f0d18df030eb35390b2f1afb247c561b20372de5b8565426"
  }
 }
