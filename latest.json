@@ -1,9 +1,11 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.22.0",
+ "version": "7.23.0",
  "date": "2026-12-24",
  "notes": [
+  "7.23: 🔗 After you drop a clip on another one's FRONT or END, a slider sets how quickly it fades, from Fast to Slow. ▶ plays just that spot.",
+  "The clips stay attached with a yellow mark and move together. Click the 🔗 to change the fade, or press ✂ Detach to make it its own clip again.",
   "7.22: 🔀 Drag a clip onto another to join them. Hold it over the FRONT or END of a clip on the Master and let go: they join with a fade.",
   "A small bar then lets you pick 🔀 Crossfade, 🌇 Fade out, 🌅 Fade in or ⬛ Through black, and how long it lasts. The app remembers it.",
   "🧲 Move the mouse off the clip, or onto its No fade strip, and it snaps on edge to edge with no transition.",
@@ -31,8 +33,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.22.0/Pancake-Blur-7.22.0-update.zip",
-  "size": 2041862,
-  "sha256": "c3740e0f9a980903e99e34c05624fe00ef16672ac3989477e20b89ad4279e3d0"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.23.0/Pancake-Blur-7.23.0-update.zip",
+  "size": 2045357,
+  "sha256": "398e66de2d5ce959abeba10f6d88d2cd35412fba6abbc1cafbe0c6681cdacef7"
  }
 }
