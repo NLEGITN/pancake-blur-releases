@@ -1,9 +1,10 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.27.0",
+ "version": "7.27.1",
  "date": "2026-12-25",
  "notes": [
+  "7.27.1: Fatality and brutality clips let the announcer finish. They end after he has said who wins, also in the videos of one fighter.",
   "7.27: 🏆 All of a fighter's fatalities in one video, and all the brutalities in another. In the 🥊 Mortal Kombat 1 box pick One per fighter, or Both.",
   "No repeats: the same finisher is used once, the best take, even when you did it on other opponents or in other arenas. Click a picture to leave one out or put one back.",
   "🆕 Only new ones leaves out finishers that were in one of your fighter videos before.",
@@ -46,18 +47,18 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.0/Pancake-Blur-7.27.0-update.zip",
-  "size": 6634481,
-  "sha256": "3fb732c28ea38ddf98c931f24e2159546280df58cd3f85293f0113cb95892eda"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-7.27.1-update.zip",
+  "size": 6636987,
+  "sha256": "0e7f6f6f15a2922db29af795ddbae456d1a42bd610a7fb3a3b7ccc0ff55a23dc"
  },
  "full": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.0/Pancake-Blur-7.27.0-no-install.zip",
-  "size": 235361788,
-  "sha256": "13d2872b3dcb745ffe6bbc360c4a84a0ee9c5062c8fb8898707a0f1c96ba543e"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-7.27.1-no-install.zip",
+  "size": 235364341,
+  "sha256": "45f01d235dcc979b502567b39ccc2ffe2ff58c8204bbcdecdfcf962beb874432"
  },
  "setup": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.0/Pancake-Blur-Setup-7.27.0.exe",
-  "size": 162645026,
-  "sha256": "a96704092f06f4b2e83e0b2f1616cbd849ee357e659c825cc6ee31dda0878e01"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-Setup-7.27.1.exe",
+  "size": 162639585,
+  "sha256": "304456f069909207c1674a6b06ee5f4dd3e3189718fd1222f3535fe081fb3904"
  }
 }
