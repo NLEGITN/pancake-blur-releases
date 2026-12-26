@@ -1,9 +1,10 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.27.1",
- "date": "2026-12-25",
+ "version": "7.28.0",
+ "date": "2026-12-26",
  "notes": [
+  "7.28: Pick a Mortal Kombat 1 fighter, any opponent and how many combos: they come together in one video.",
   "7.27.1: Fatality and brutality clips let the announcer finish. They end after he has said who wins, also in the videos of one fighter.",
   "7.27: 🏆 All of a fighter's fatalities in one video, and all the brutalities in another. In the 🥊 Mortal Kombat 1 box pick One per fighter, or Both.",
   "No repeats: the same finisher is used once, the best take, even when you did it on other opponents or in other arenas. Click a picture to leave one out or put one back.",
@@ -47,18 +48,18 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-7.27.1-update.zip",
-  "size": 6636987,
-  "sha256": "0e7f6f6f15a2922db29af795ddbae456d1a42bd610a7fb3a3b7ccc0ff55a23dc"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-7.28.0-update.zip",
+  "size": 6646683,
+  "sha256": "32e2af31e2b8d8e53605712d22366be41fa7459fe2da12a5814350fa93e25c7a"
  },
  "full": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-7.27.1-no-install.zip",
-  "size": 235364341,
-  "sha256": "45f01d235dcc979b502567b39ccc2ffe2ff58c8204bbcdecdfcf962beb874432"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-7.28.0-no-install.zip",
+  "size": 235374194,
+  "sha256": "e07951596fc347d3c7115511e48793743352fa9f28fc480ecd412257bbb138c8"
  },
  "setup": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.27.1/Pancake-Blur-Setup-7.27.1.exe",
-  "size": 162639585,
-  "sha256": "304456f069909207c1674a6b06ee5f4dd3e3189718fd1222f3535fe081fb3904"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-Setup-7.28.0.exe",
+  "size": 162655472,
+  "sha256": "802e2001a13677222fc6e11c30a40c56a9d2714b739093cacc838503473517fb"
  }
 }
