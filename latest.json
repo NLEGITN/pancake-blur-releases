@@ -1,9 +1,11 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.28.0",
+ "version": "7.29.0",
  "date": "2026-12-26",
  "notes": [
+  "7.29: Endless combos: real hits of any Mortal Kombat 1 fighter stitched into one attack that never stops. Is it real?",
+  "The app reminds you before one goes to YouTube, and adds YouTube’s altered content label if you want it.",
   "7.28: Pick a Mortal Kombat 1 fighter, any opponent and how many combos: they come together in one video.",
   "7.27.1: Fatality and brutality clips let the announcer finish. They end after he has said who wins, also in the videos of one fighter.",
   "7.27: 🏆 All of a fighter's fatalities in one video, and all the brutalities in another. In the 🥊 Mortal Kombat 1 box pick One per fighter, or Both.",
@@ -48,18 +50,18 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-7.28.0-update.zip",
-  "size": 6646683,
-  "sha256": "32e2af31e2b8d8e53605712d22366be41fa7459fe2da12a5814350fa93e25c7a"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-7.29.0-update.zip",
+  "size": 6715187,
+  "sha256": "29a6df32ae77d405dbb7751a9f887a5b8acdd58c85bd6802d34ae3ed52a2d3a1"
  },
  "full": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-7.28.0-no-install.zip",
-  "size": 235374194,
-  "sha256": "e07951596fc347d3c7115511e48793743352fa9f28fc480ecd412257bbb138c8"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-7.29.0-no-install.zip",
+  "size": 235442934,
+  "sha256": "975f731cd4dde62371a35719745ed60be4d8205f4dc1d5351a1eb70f12547687"
  },
  "setup": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.28.0/Pancake-Blur-Setup-7.28.0.exe",
-  "size": 162655472,
-  "sha256": "802e2001a13677222fc6e11c30a40c56a9d2714b739093cacc838503473517fb"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-Setup-7.29.0.exe",
+  "size": 162740568,
+  "sha256": "aee6dd6814a25718ffe299837663acca628ab8f51fb10f0f3b0c169628ebe806"
  }
 }
