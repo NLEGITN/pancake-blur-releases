@@ -1,9 +1,10 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.29.0",
+ "version": "7.30.0",
  "date": "2026-12-26",
  "notes": [
+  "7.30: One extra long combo replaces Endless: smooth like the game, with a kameo where there is one, and it only stops when the other fighter is on the ground.",
   "7.29: Endless combos: real hits of any Mortal Kombat 1 fighter stitched into one attack that never stops. Is it real?",
   "The app reminds you before one goes to YouTube, and adds YouTube’s altered content label if you want it.",
   "7.28: Pick a Mortal Kombat 1 fighter, any opponent and how many combos: they come together in one video.",
@@ -50,18 +51,18 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-7.29.0-update.zip",
-  "size": 6715187,
-  "sha256": "29a6df32ae77d405dbb7751a9f887a5b8acdd58c85bd6802d34ae3ed52a2d3a1"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-7.30.0-update.zip",
+  "size": 6716167,
+  "sha256": "ed23a8b288bc2cd70016cfe57d7a0c7522e5000e265880a13bf37bc18b484a11"
  },
  "full": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-7.29.0-no-install.zip",
-  "size": 235442934,
-  "sha256": "975f731cd4dde62371a35719745ed60be4d8205f4dc1d5351a1eb70f12547687"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-7.30.0-no-install.zip",
+  "size": 235443994,
+  "sha256": "74697512b296e9c4db4c31824c3c7ce4230d63fd26aaf49586ccbaba0b3fc210"
  },
  "setup": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.29.0/Pancake-Blur-Setup-7.29.0.exe",
-  "size": 162740568,
-  "sha256": "aee6dd6814a25718ffe299837663acca628ab8f51fb10f0f3b0c169628ebe806"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-Setup-7.30.0.exe",
+  "size": 162687400,
+  "sha256": "446510a6b38ae3482fbb024d172b7bb9a469c36c2c3dfb3d71852240660017d9"
  }
 }
