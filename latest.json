@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.30.0",
- "date": "2026-12-26",
+ "version": "7.31.0",
+ "date": "2026-12-29",
  "notes": [
+  "7.31: 🔴 Record gameplay. Press it, play, press Stop, and the recording is in the app ready to cut. No 60-minute limit. It needs a capture card like the Elgato 4K X.",
+  "Nothing gets lost: after a power cut all but the last seconds is kept, and it stops by itself before the drive is full.",
+  "Black picture? On the PS5 turn off Enable HDCP (Settings, System, HDMI). Close Elgato Studio and OBS first.",
   "7.30: One extra long combo replaces Endless: smooth like the game, with a kameo where there is one, and it only stops when the other fighter is on the ground.",
   "7.29: Endless combos: real hits of any Mortal Kombat 1 fighter stitched into one attack that never stops. Is it real?",
   "The app reminds you before one goes to YouTube, and adds YouTube’s altered content label if you want it.",
@@ -51,18 +54,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-7.30.0-update.zip",
-  "size": 6716167,
-  "sha256": "ed23a8b288bc2cd70016cfe57d7a0c7522e5000e265880a13bf37bc18b484a11"
- },
- "full": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-7.30.0-no-install.zip",
-  "size": 235443994,
-  "sha256": "74697512b296e9c4db4c31824c3c7ce4230d63fd26aaf49586ccbaba0b3fc210"
- },
- "setup": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.30.0/Pancake-Blur-Setup-7.30.0.exe",
-  "size": 162687400,
-  "sha256": "446510a6b38ae3482fbb024d172b7bb9a469c36c2c3dfb3d71852240660017d9"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.31.0/Pancake-Blur-7.31.0-update.zip",
+  "size": 6737289,
+  "sha256": "482006a273da9e87ee14ba33384713ba0253db3f1bf776ccdc8cf5efcc6a9f25"
  }
 }
