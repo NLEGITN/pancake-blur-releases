@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.31.0",
- "date": "2026-12-29",
+ "version": "7.32.0",
+ "date": "2026-12-30",
  "notes": [
+  "7.32: Space plays and stops the video. The left and right arrow keys go 1 frame. Shift + left or right goes 10 frames. This works wherever a video shows.",
+  "The keys also keep working after you moved a slider, ticked a box or used a menu.",
+  "To nudge a picked picture, hold Alt and press an arrow. In Adjust clip the , and . keys trim the picked edge.",
   "7.31: 🔴 Record gameplay. Press it, play, press Stop, and the recording is in the app ready to cut. No 60-minute limit. It needs a capture card like the Elgato 4K X.",
   "Nothing gets lost: after a power cut all but the last seconds is kept, and it stops by itself before the drive is full.",
   "Black picture? On the PS5 turn off Enable HDCP (Settings, System, HDMI). Close Elgato Studio and OBS first.",
@@ -54,8 +57,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.31.0/Pancake-Blur-7.31.0-update.zip",
-  "size": 6737289,
-  "sha256": "482006a273da9e87ee14ba33384713ba0253db3f1bf776ccdc8cf5efcc6a9f25"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.32.0/Pancake-Blur-7.32.0-update.zip",
+  "size": 6745154,
+  "sha256": "1aa557d354aad40d97a7c8369533b2a1824b404532ff02bad75594053d7404ce"
  }
 }
