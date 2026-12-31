@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.42.0",
+ "version": "7.43.0",
  "date": "2026-12-31",
  "notes": [
+  "7.43: 📜 Licenses in order, so the app is ready to be sold one day. Help, Licences & privacy shows them all.",
+  "The hit counter on extra long combos is drawn with a free font now. It looks almost the same.",
+  "A small line above the upload buttons links YouTube's terms.",
   "7.42: ⭕ A red circle that follows things. Press ⭕ Circle under the preview, press on the middle of a car, a player or anything else and pull outwards. The outlined circle stays on it, frame by frame.",
   "Not on it somewhere? Go to that frame with ← → and drag the circle. Your ◆ points never move, and the frames around them are followed again.",
   "Jump ahead and place the circle there too: in between it moves on a smooth curve through your points. 〰 My points only turns the following off.",
@@ -95,8 +98,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.42.0/Pancake-Blur-7.42.0-update.zip",
-  "size": 7277080,
-  "sha256": "dc625c87ad4f2ce3707e88e81e5539cecb6379c52248eef7d241d04074de939a"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.43.0/Pancake-Blur-7.43.0-update.zip",
+  "size": 7425964,
+  "sha256": "a2b493d558736b001608cc2cb217917417f25afe64a7d66598ea4c2e5da5dc6f"
  }
 }

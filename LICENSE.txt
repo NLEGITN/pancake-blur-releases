@@ -1,0 +1,7 @@
+Pancake Blur, all rights reserved.
+
+The files here are published so that the Pancake Blur app can update itself. Using the app is covered by EULA.txt inside each
+update. You may not sell, re-publish or change the app, except where the law or an open-source licence allows it.
+
+Open-source parts keep their own licences: see THIRD-PARTY-NOTICES.txt and app/legal inside each update, and eyes/LICENSE for
+the recognition models in the eyes folder (Apache License 2.0).
