@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.33.0",
+ "version": "7.34.0",
  "date": "2026-12-31",
  "notes": [
+  "7.34: 🔬 Closer zoom in ✂ Adjust clip. Drag the film strip to slide it, also after you cut it. Press 🎞 Frames to see every single frame.",
+  "Press and keep still for one second, then move the mouse: one frame at a time. To scrub, drag the time ruler on top. The mouse wheel zooms into the big picture.",
+  "⏪ Hold Shift and drag to mark frames, then press 🔁 Then back: a crash plays, and right behind it the same crash backwards. Copy, Paste and Reverse are there too, sound included.",
   "7.33: 😂 30 funny videos: load a recording of any length, from a few seconds to many hours, and press one button. You get up to 30 finished videos, only the really funny parts.",
   "🏷 Every video gets its own hashtags. No two videos share the same set, and your GTA 6 videos still start with #GTA6 #GrandtheftAuto6.",
   "📅 The videos go into a new folder every day by themselves. You can switch it off with the tick under the button.",
@@ -62,8 +65,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.33.0/Pancake-Blur-7.33.0-update.zip",
-  "size": 6755079,
-  "sha256": "fdc8ed21870c7005655d1008ff65ac74382ebe8aba5e4f2e4594425dc4095bbf"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.34.0/Pancake-Blur-7.34.0-update.zip",
+  "size": 6768507,
+  "sha256": "268aae9efeeb0a3b978f7abf590b70cfa0172ee8fb53066db579ff17ba49628b"
  }
 }
