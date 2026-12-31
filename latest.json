@@ -1,9 +1,36 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.32.0",
- "date": "2026-12-30",
+ "version": "7.39.0",
+ "date": "2026-12-31",
  "notes": [
+  "7.39: 🧊 3D models over your video. Drop FBX files (GLB or a zip works too) onto a clip, or press 🧊 3D. Pull the ends of the layer to choose how long they show.",
+  "Hundreds of models fit in one 3D scene: ⧉ Make copies, box pick, group, Cloud, Grid, Ring, Spiral. They spin, float, circle or drift by themselves, or move with ◆ keys. 🎥 Camera flies through the scene.",
+  "3D layers take masks, the soft mask brush, styles and blend modes like any other layer. ✂ In front puts masked footage over them.",
+  "◐ Blend modes you can see: a pink tag on the side of the clip. Click it, or press ◐, and step through the blends with ↑ ↓.",
+  "7.38: 🖌 Soft mask brush in ✂ Cut out, like a layer mask in Photoshop. Black hides, white brings it back, and every grey in between is partly see-through. Size, Soft and Strength.",
+  "◧ Fade melts a whole side away: drag a line. 🪣 Fill paints everything at once. ◐ Mask shows you the mask itself.",
+  "It works with the pen, with every blend mode, on shapes, and frame by frame.",
+  "7.37: ✒ Bezier pen in ✂ Cut out. Click for corners, drag for curves, close the outline. Bend any line, zoom in close, add areas and holes.",
+  "🎬 Behind it: pick a recording from any other game and it plays behind your mask.",
+  "🎞 Frame by frame: change the mask, or move, size and turn the cut-out, on every single frame. The frames before stay as they are.",
+  "🎮 Drop videos from any games right where you want them: on the MASTER, a layer, a working timeline or the picture.",
+  "🏷 Every video in Media shows its game. Mixed videos get a hashtag for each one, and GTA 6 still starts with #GTA6 #GrandtheftAuto6.",
+  "Videos 1–9 now bring their layers, masks and effects along.",
+  "7.36: 🔗 Connecting YouTube and TikTok is much simpler. Open Publish and press Set up YouTube. The page is drawn for you, and everything on it is grey except the one thing to press.",
+  "Press it on the real page, then press I did it, and the next one lights up. Anything you have to paste comes with its own Copy button, one at a time.",
+  "7.35: ⬆ Chop below, drag up. Click a clip on a working timeline, press Space, and press S wherever you want a cut. It keeps playing.",
+  "E sends the part you just watched up to the end of the MASTER. Delete throws it away.",
+  "Or drag pieces up: a green box shows exactly where they land, at the end, in an empty space or inside a clip. Dragging is much smoother.",
+  "Pick several with Shift+click: they land one after the other. Your chopped pieces stay below (hold Ctrl to move them), and a green ✓ marks footage you already used.",
+  "7.34: 🔬 Closer zoom in ✂ Adjust clip. Drag the film strip to slide it, also after you cut it. Press 🎞 Frames to see every single frame.",
+  "Press and keep still for one second, then move the mouse: one frame at a time. To scrub, drag the time ruler on top. The mouse wheel zooms into the big picture.",
+  "⏪ Hold Shift and drag to mark frames, then press 🔁 Then back: a crash plays, and right behind it the same crash backwards. Copy, Paste and Reverse are there too, sound included.",
+  "7.33: 😂 30 funny videos: load a recording of any length, from a few seconds to many hours, and press one button. You get up to 30 finished videos, only the really funny parts.",
+  "🏷 Every video gets its own hashtags. No two videos share the same set, and your GTA 6 videos still start with #GTA6 #GrandtheftAuto6.",
+  "📅 The videos go into a new folder every day by themselves. You can switch it off with the tick under the button.",
+  "📂 When a save is done, the folder opens on top of your screen. You can switch it off in My days.",
+  "🎬 Short clips now work too: a clip under 20 seconds is used whole. Drop many clips at once and Overnight makes them one after the other.",
   "7.32: Space plays and stops the video. The left and right arrow keys go 1 frame. Shift + left or right goes 10 frames. This works wherever a video shows.",
   "The keys also keep working after you moved a slider, ticked a box or used a menu.",
   "To nudge a picked picture, hold Alt and press an arrow. In Adjust clip the , and . keys trim the picked edge.",
@@ -57,8 +84,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.32.0/Pancake-Blur-7.32.0-update.zip",
-  "size": 6745154,
-  "sha256": "1aa557d354aad40d97a7c8369533b2a1824b404532ff02bad75594053d7404ce"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.39.0/Pancake-Blur-7.39.0-update.zip",
+  "size": 7171167,
+  "sha256": "c6e5deb300d5624e4d835186c25f748d6b602243f094fa4e00e668fa46deb009"
  }
 }
