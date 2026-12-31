@@ -1,9 +1,15 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.36.0",
+ "version": "7.37.0",
  "date": "2026-12-31",
  "notes": [
+  "7.37: ✒ Bezier pen in ✂ Cut out. Click for corners, drag for curves, close the outline. Bend any line, zoom in close, add areas and holes.",
+  "🎬 Behind it: pick a recording from any other game and it plays behind your mask.",
+  "🎞 Frame by frame: change the mask, or move, size and turn the cut-out, on every single frame. The frames before stay as they are.",
+  "🎮 Drop videos from any games right where you want them: on the MASTER, a layer, a working timeline or the picture.",
+  "🏷 Every video in Media shows its game. Mixed videos get a hashtag for each one, and GTA 6 still starts with #GTA6 #GrandtheftAuto6.",
+  "Videos 1–9 now bring their layers, masks and effects along.",
   "7.36: 🔗 Connecting YouTube and TikTok is much simpler. Open Publish and press Set up YouTube. The page is drawn for you, and everything on it is grey except the one thing to press.",
   "Press it on the real page, then press I did it, and the next one lights up. Anything you have to paste comes with its own Copy button, one at a time.",
   "7.35: ⬆ Chop below, drag up. Click a clip on a working timeline, press Space, and press S wherever you want a cut. It keeps playing.",
@@ -71,8 +77,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.36.0/Pancake-Blur-7.36.0-update.zip",
-  "size": 6786914,
-  "sha256": "933166aa6b24bdf08325746982d70e7f195d6db3539bbc564416d96916ea7d38"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.37.0/Pancake-Blur-7.37.0-update.zip",
+  "size": 6831114,
+  "sha256": "02a1aa302856cafe77df0ddab3aef0ad310005c691242e1263fae56d596ee9bb"
  }
 }
