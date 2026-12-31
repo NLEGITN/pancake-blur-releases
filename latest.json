@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.43.0",
+ "version": "7.44.0",
  "date": "2026-12-31",
  "notes": [
+  "7.44: 🔗 Attach things to the circle. In the 🔦 Light tab press 🔗 Attach something and pick a text, picture, clip, cut-out, shape, mini TV or 3D scene. It goes wherever the circle goes.",
+  "👻 The circle is then only a guide: you see it while you edit, it is not in the saved video. 🎬 In the video shows it again.",
+  "Drag an attached thing on the video to place it, the mouse wheel makes it bigger or smaller. It grows with the car or player and fades out while that is hidden. You can switch both off.",
+  "Fixed: in wide videos the circle was not in the right place in the saved video.",
   "7.43: 📜 Licenses in order, so the app is ready to be sold one day. Help, Licences & privacy shows them all.",
   "The hit counter on extra long combos is drawn with a free font now. It looks almost the same.",
   "A small line above the upload buttons links YouTube's terms.",
@@ -98,8 +102,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.43.0/Pancake-Blur-7.43.0-update.zip",
-  "size": 7425964,
-  "sha256": "a2b493d558736b001608cc2cb217917417f25afe64a7d66598ea4c2e5da5dc6f"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.44.0/Pancake-Blur-7.44.0-update.zip",
+  "size": 7463255,
+  "sha256": "5730f345b4417d7d5a41f177c59c582f4e6801d05ddaa8bb99eae852592fe66c"
  }
 }
