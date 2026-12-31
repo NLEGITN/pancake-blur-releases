@@ -1,9 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.41.0",
+ "version": "7.42.0",
  "date": "2026-12-31",
  "notes": [
+  "7.42: ⭕ A red circle that follows things. Press ⭕ Circle under the preview, press on the middle of a car, a player or anything else and pull outwards. The outlined circle stays on it, frame by frame.",
+  "Not on it somewhere? Go to that frame with ← → and drag the circle. Your ◆ points never move, and the frames around them are followed again.",
+  "Jump ahead and place the circle there too: in between it moves on a smooth curve through your points. 〰 My points only turns the following off.",
+  "When the thing is hidden or leaves the picture, the circle fades out and comes back when it is seen again.",
+  "Circle, box or arrow, any color, thickness and size. It stays right when you trim, slow down or zoom the clip. New tour, lesson and star skill.",
   "7.41: 📷 Render any frame as a picture. Stop on a frame, press 📷 Render under the preview (or Alt+P) and pick HD, 1440p, 4K or 8K. It is made from your original recording, with your text, 3D models and effects.",
   "Every shape: vertical, wide, square, 4:5 or your own width and height, with the edges cut off, blurred or black. See-through background keeps only your 3D models, text and pictures.",
   "💾 Save picture puts it in today's folder. ⧉ Copy lets you paste it anywhere. ← → goes to other frames.",
@@ -90,8 +95,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.41.0/Pancake-Blur-7.41.0-update.zip",
-  "size": 7204632,
-  "sha256": "9afdef8080c750c5828751944a7b7e9d11f72f04eec3a6c1f7d7f8870800ae7d"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.42.0/Pancake-Blur-7.42.0-update.zip",
+  "size": 7277080,
+  "sha256": "dc625c87ad4f2ce3707e88e81e5539cecb6379c52248eef7d241d04074de939a"
  }
 }
