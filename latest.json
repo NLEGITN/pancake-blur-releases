@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.34.0",
+ "version": "7.35.0",
  "date": "2026-12-31",
  "notes": [
+  "7.35: ⬆ Chop below, drag up. Click a clip on a working timeline, press Space, and press S wherever you want a cut. It keeps playing.",
+  "E sends the part you just watched up to the end of the MASTER. Delete throws it away.",
+  "Or drag pieces up: a green box shows exactly where they land, at the end, in an empty space or inside a clip. Dragging is much smoother.",
+  "Pick several with Shift+click: they land one after the other. Your chopped pieces stay below (hold Ctrl to move them), and a green ✓ marks footage you already used.",
   "7.34: 🔬 Closer zoom in ✂ Adjust clip. Drag the film strip to slide it, also after you cut it. Press 🎞 Frames to see every single frame.",
   "Press and keep still for one second, then move the mouse: one frame at a time. To scrub, drag the time ruler on top. The mouse wheel zooms into the big picture.",
   "⏪ Hold Shift and drag to mark frames, then press 🔁 Then back: a crash plays, and right behind it the same crash backwards. Copy, Paste and Reverse are there too, sound included.",
@@ -65,8 +69,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.34.0/Pancake-Blur-7.34.0-update.zip",
-  "size": 6768507,
-  "sha256": "268aae9efeeb0a3b978f7abf590b70cfa0172ee8fb53066db579ff17ba49628b"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.35.0/Pancake-Blur-7.35.0-update.zip",
+  "size": 6779524,
+  "sha256": "665d175a3f2a4804dc8f1d36bb25de3feb34bb67658391c774fe75ee0f14fda0"
  }
 }
