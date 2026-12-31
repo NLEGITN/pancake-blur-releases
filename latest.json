@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.37.0",
+ "version": "7.38.0",
  "date": "2026-12-31",
  "notes": [
+  "7.38: 🖌 Soft mask brush in ✂ Cut out, like a layer mask in Photoshop. Black hides, white brings it back, and every grey in between is partly see-through. Size, Soft and Strength.",
+  "◧ Fade melts a whole side away: drag a line. 🪣 Fill paints everything at once. ◐ Mask shows you the mask itself.",
+  "It works with the pen, with every blend mode, on shapes, and frame by frame.",
   "7.37: ✒ Bezier pen in ✂ Cut out. Click for corners, drag for curves, close the outline. Bend any line, zoom in close, add areas and holes.",
   "🎬 Behind it: pick a recording from any other game and it plays behind your mask.",
   "🎞 Frame by frame: change the mask, or move, size and turn the cut-out, on every single frame. The frames before stay as they are.",
@@ -77,8 +80,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.37.0/Pancake-Blur-7.37.0-update.zip",
-  "size": 6831114,
-  "sha256": "02a1aa302856cafe77df0ddab3aef0ad310005c691242e1263fae56d596ee9bb"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.38.0/Pancake-Blur-7.38.0-update.zip",
+  "size": 6846978,
+  "sha256": "05586bd2a02f91cbb79d0effb77c0b6e7c56d7e10b38c2419cf03775844e7cf0"
  }
 }
