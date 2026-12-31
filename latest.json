@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.38.0",
+ "version": "7.39.0",
  "date": "2026-12-31",
  "notes": [
+  "7.39: 🧊 3D models over your video. Drop FBX files (GLB or a zip works too) onto a clip, or press 🧊 3D. Pull the ends of the layer to choose how long they show.",
+  "Hundreds of models fit in one 3D scene: ⧉ Make copies, box pick, group, Cloud, Grid, Ring, Spiral. They spin, float, circle or drift by themselves, or move with ◆ keys. 🎥 Camera flies through the scene.",
+  "3D layers take masks, the soft mask brush, styles and blend modes like any other layer. ✂ In front puts masked footage over them.",
+  "◐ Blend modes you can see: a pink tag on the side of the clip. Click it, or press ◐, and step through the blends with ↑ ↓.",
   "7.38: 🖌 Soft mask brush in ✂ Cut out, like a layer mask in Photoshop. Black hides, white brings it back, and every grey in between is partly see-through. Size, Soft and Strength.",
   "◧ Fade melts a whole side away: drag a line. 🪣 Fill paints everything at once. ◐ Mask shows you the mask itself.",
   "It works with the pen, with every blend mode, on shapes, and frame by frame.",
@@ -80,8 +84,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.38.0/Pancake-Blur-7.38.0-update.zip",
-  "size": 6846978,
-  "sha256": "05586bd2a02f91cbb79d0effb77c0b6e7c56d7e10b38c2419cf03775844e7cf0"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.39.0/Pancake-Blur-7.39.0-update.zip",
+  "size": 7171167,
+  "sha256": "c6e5deb300d5624e4d835186c25f748d6b602243f094fa4e00e668fa46deb009"
  }
 }
