@@ -1,9 +1,32 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.39.0",
+ "version": "7.45.0",
  "date": "2026-12-31",
  "notes": [
+  "7.45: 🖥 Room for the picture. On a wide screen the preview, the Media panel and the right-hand panel use the full height. One tick in ⤢ Layout (Tall panels) goes back to your old layout.",
+  "On ordinary screens the preview sits next to its buttons, so you always see it.",
+  "Scrubbing and playing draw less and run smoother, most of all with several layers.",
+  "Fit shows the whole timeline, also when a recording is longer than half an hour.",
+  "Lots of cut-off buttons and labels fixed. Export Settings says what each choice makes, and greys out what would make nothing.",
+  "7.44: 🔗 Attach things to the circle. In the 🔦 Light tab press 🔗 Attach something and pick a text, picture, clip, cut-out, shape, mini TV or 3D scene. It goes wherever the circle goes.",
+  "👻 The circle is then only a guide: you see it while you edit, it is not in the saved video. 🎬 In the video shows it again.",
+  "Drag an attached thing on the video to place it, the mouse wheel makes it bigger or smaller. It grows with the car or player and fades out while that is hidden. You can switch both off.",
+  "Fixed: in wide videos the circle was not in the right place in the saved video.",
+  "7.43: 📜 Licenses in order, so the app is ready to be sold one day. Help, Licences & privacy shows them all.",
+  "The hit counter on extra long combos is drawn with a free font now. It looks almost the same.",
+  "A small line above the upload buttons links YouTube's terms.",
+  "7.42: ⭕ A red circle that follows things. Press ⭕ Circle under the preview, press on the middle of a car, a player or anything else and pull outwards. The outlined circle stays on it, frame by frame.",
+  "Not on it somewhere? Go to that frame with ← → and drag the circle. Your ◆ points never move, and the frames around them are followed again.",
+  "Jump ahead and place the circle there too: in between it moves on a smooth curve through your points. 〰 My points only turns the following off.",
+  "When the thing is hidden or leaves the picture, the circle fades out and comes back when it is seen again.",
+  "Circle, box or arrow, any color, thickness and size. It stays right when you trim, slow down or zoom the clip. New tour, lesson and star skill.",
+  "7.41: 📷 Render any frame as a picture. Stop on a frame, press 📷 Render under the preview (or Alt+P) and pick HD, 1440p, 4K or 8K. It is made from your original recording, with your text, 3D models and effects.",
+  "Every shape: vertical, wide, square, 4:5 or your own width and height, with the edges cut off, blurred or black. See-through background keeps only your 3D models, text and pictures.",
+  "💾 Save picture puts it in today's folder. ⧉ Copy lets you paste it anywhere. ← → goes to other frames.",
+  "Videos too: Export, then Size, now has vertical 1440p and 4K, wide 1440p, 4:5, square and your own size. Text and captions are drawn sharp at the bigger size.",
+  "Fixed: when the same piece of a recording was on the Master twice, layers, effects and volume over the second one were wrong in the saved video.",
+  "7.40: ◐ Blend modes on the Gameplay track. Click a clip, press ◐ Normal beside it and step through the blends with ↑ ↓. Your footage blends with the 3D models, shapes and clips that lie on it. A pink tag on the side of the clip shows which blend is on.",
   "7.39: 🧊 3D models over your video. Drop FBX files (GLB or a zip works too) onto a clip, or press 🧊 3D. Pull the ends of the layer to choose how long they show.",
   "Hundreds of models fit in one 3D scene: ⧉ Make copies, box pick, group, Cloud, Grid, Ring, Spiral. They spin, float, circle or drift by themselves, or move with ◆ keys. 🎥 Camera flies through the scene.",
   "3D layers take masks, the soft mask brush, styles and blend modes like any other layer. ✂ In front puts masked footage over them.",
@@ -84,8 +107,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.39.0/Pancake-Blur-7.39.0-update.zip",
-  "size": 7171167,
-  "sha256": "c6e5deb300d5624e4d835186c25f748d6b602243f094fa4e00e668fa46deb009"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.45.0/Pancake-Blur-7.45.0-update.zip",
+  "size": 7475431,
+  "sha256": "b107cdbbb0ffc914d731d1a2d584635571cf76dfb49065a0c2787ae0240268b3"
  }
 }
