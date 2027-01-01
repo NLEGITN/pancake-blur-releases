@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.46.0",
+ "version": "7.47.0",
  "date": "2027-01-01",
  "notes": [
+  "7.47: 🎬 New video from recording shows your clips right above your timelines. The first ones come in after a few seconds, while it is still looking for more.",
+  "Rest the mouse on a clip to watch it, click to hear it. Drag the good ones onto any Working Timeline or the 👑 MASTER. Ctrl+click takes several at once.",
+  "＋ puts a clip at the end of the MASTER, ✂ trims it, ✕ throws it out. A green ✓ shows what you already used.",
+  "⚡ Searching a recording is much faster, most of all after you taught it with 🚚, 👍 or 👎.",
   "7.46: ⬆⬇ Put a cut clip over or under any other clip. Cut a piece, then drag it up onto Layers or down onto the new ⬇ Under row. Stack as many as you like.",
   "One press does it too: ⬆ Over and ⬇ Under appear next to the picked clip. Keys: Alt + ↑ and Alt + ↓.",
   "Striped means hidden by the clip above. Click it: ◐ See through mixes both clips, ✂ Cut out keeps only a part of the top clip.",
@@ -112,8 +116,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.46.0/Pancake-Blur-7.46.0-update.zip",
-  "size": 7516230,
-  "sha256": "818935715c27d0fc7dd14b5cacbdcf1ceffd38f743ebf1afd871a63d6b6889e3"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.47.0/Pancake-Blur-7.47.0-update.zip",
+  "size": 7555816,
+  "sha256": "8ad5e5a54431524c185ecb654c27f18cbc943e126d7a17d2e1fffdf355fc956e"
  }
 }
