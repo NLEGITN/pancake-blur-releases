@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.47.0",
- "date": "2027-01-01",
+ "version": "7.48.0",
+ "date": "2027-01-02",
  "notes": [
+  "7.48: 🗂 Fewer buttons. Your everyday tools stay in view, the rest sits in a few menus: ✂ More edits, 🥞 Layers, ⏱ Speed, 🎨 Effects, 👁 View. All keys work as before.",
+  "📌 beside a tool keeps it on the bar for good. Press it again to put it back.",
+  "Simple (at the top) is really simple now: only what a normal video needs, bigger pictures, empty tracks fold away. Pro brings everything back.",
+  "Doubled buttons are gone, and it is calm under the preview. New tour, lesson step and star skill (Favourites).",
   "7.47: 🎬 New video from recording shows your clips right above your timelines. The first ones come in after a few seconds, while it is still looking for more.",
   "Rest the mouse on a clip to watch it, click to hear it. Drag the good ones onto any Working Timeline or the 👑 MASTER. Ctrl+click takes several at once.",
   "＋ puts a clip at the end of the MASTER, ✂ trims it, ✕ throws it out. A green ✓ shows what you already used.",
@@ -116,8 +120,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.47.0/Pancake-Blur-7.47.0-update.zip",
-  "size": 7555816,
-  "sha256": "8ad5e5a54431524c185ecb654c27f18cbc943e126d7a17d2e1fffdf355fc956e"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.48.0/Pancake-Blur-7.48.0-update.zip",
+  "size": 7584750,
+  "sha256": "2e36d421a736ef432d2148c41b0a9796fce5a147798480fc1fcb5f623961f939"
  }
 }
