@@ -1,9 +1,12 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.54.0",
+ "version": "7.55.0",
  "date": "2027-01-02",
  "notes": [
+  "7.55: 🔍 Zoomed in stays zoomed in. Zoom in on a spot in the preview, press ⇄, and PhotoCraft opens zoomed in on exactly that spot.",
+  "Frame by frame keeps your zoom from one frame to the next, also the zoom you make in PhotoCraft.",
+  "Fixed: frame by frame could skip the first frame by itself.",
   "7.54: 🎞 Paint frame by frame, very fast. Press Ctrl+Alt+J, paint in PhotoCraft, press Alt+→: it is saved onto that frame and the next frame opens in the same window. Alt+← goes back, Alt+J comes back to Pancake Blur.",
   "Your last painting shows through faintly. You choose how many frames a painting lasts. All of them lie in one tidy row, hundreds are fine.",
   "⇄ PhotoCraft is much faster both ways: the next picture is made ready while you look at it, and PhotoCraft stays open.",
@@ -152,8 +155,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.54.0/Pancake-Blur-7.54.0-update.zip",
-  "size": 7862997,
-  "sha256": "37aef6d03765570e1fab1f49987e68d459ea4b4c3ad203dce835e51468a079be"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.55.0/Pancake-Blur-7.55.0-update.zip",
+  "size": 7869282,
+  "sha256": "bad7190d7c4dd1ae4ec0dbfd47731b6d94bf2fa848c11a6c000841fc6c37c79f"
  }
 }
