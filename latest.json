@@ -1,9 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.49.0",
+ "version": "7.50.0",
  "date": "2027-01-02",
  "notes": [
+  "7.50: 🖌 Mask brushes like in Photoshop. Click a clip, press 🖌 Mask, pick a brush and paint away what should not show.",
+  "13 brushes: soft, hard, air, ink, chalk, torn paper, splatter, spray, comic dots, ink lines, water, smoke and pixels. ＋ makes your own brush from any picture.",
+  "📷 Render in the same window makes a big, sharp picture of the frame, up to 8K. What you see is what you get.",
+  "Masks are now as fine as your recording, and clips with a still mask save faster.",
+  "New tour, lesson and star reward (🪞 Mirror brush paints both sides at once).",
   "7.49: 🥞 Fifty clips over and fifty under, or more. Tall stacks under the gameplay now play and save like the ones over it, and the 🥞 Layers panel shows them all in one list with the gameplay in between.",
   "🔍 Zoom almost without an end: hold Ctrl and turn the wheel, in until one frame fills the timeline, out until hours fit. What is under the mouse stays there.",
   "Ctrl + wheel over the row names makes the rows thinner or taller. Press Fit twice to see every layer at once, once more for the normal size.",
@@ -125,8 +130,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.49.0/Pancake-Blur-7.49.0-update.zip",
-  "size": 7606116,
-  "sha256": "fbe8bb573a1ea212384d1cfb5f53556b928c388ab262b868e1e94180ce9d0c1f"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.50.0/Pancake-Blur-7.50.0-update.zip",
+  "size": 7622774,
+  "sha256": "2c2c1a7fb06ed366a73b83d52cb20708d8f0525a343d4724f7f1468c4cb6789a"
  }
 }
