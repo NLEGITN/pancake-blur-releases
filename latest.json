@@ -1,9 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.50.0",
+ "version": "7.51.0",
  "date": "2027-01-02",
  "notes": [
+  "7.51: 🎯 One key to a clip or a cut. Point at a clip and press Z: it fills the timeline. Right on a cut, Z shows it frame by frame. Z again goes back.",
+  "Pick several clips first and Z shows them all. Shift + Z goes to the nearest cut, ↑ and ↓ go from cut to cut and stay close.",
+  "The same on MASTER, layers, added sounds and your Working Timelines. Two buttons beside Fit: 🔍 Clip and 🔍 Cut.",
+  "Up close every step is one frame: the magnet no longer pulls you off it, and layer clips can be as short as 2 frames.",
+  "New tour, lesson and star skill (Cut finder).",
   "7.50: 🖌 Mask brushes like in Photoshop. Click a clip, press 🖌 Mask, pick a brush and paint away what should not show.",
   "13 brushes: soft, hard, air, ink, chalk, torn paper, splatter, spray, comic dots, ink lines, water, smoke and pixels. ＋ makes your own brush from any picture.",
   "📷 Render in the same window makes a big, sharp picture of the frame, up to 8K. What you see is what you get.",
@@ -130,8 +135,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.50.0/Pancake-Blur-7.50.0-update.zip",
-  "size": 7622774,
-  "sha256": "2c2c1a7fb06ed366a73b83d52cb20708d8f0525a343d4724f7f1468c4cb6789a"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.51.0/Pancake-Blur-7.51.0-update.zip",
+  "size": 7644429,
+  "sha256": "89ea1c31fa019a78a376147f5cee7892188ed69c61bb793bb1396d1e757ab20f"
  }
 }
