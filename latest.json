@@ -1,9 +1,13 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.56.0",
+ "version": "7.57.0",
  "date": "2027-01-02",
  "notes": [
+  "7.57: 👁 🗣 Find the funny ones too, with one press. At your first clip search, press ⬇ Get both (3 GB, one time). One watches your gameplay, the other understands what’s said.",
+  "Your clips come right away. When both are ready, the same search runs again by itself and brings the funny ones.",
+  "Fixed: “Listen to what’s said” could stay off after the download, so funny lines were never looked for.",
+  "Jokes told in calm talk are found better, and every funny line gets a second look before it counts.",
   "7.56: 🎬 Every found clip, one drag away. Find my clips now shows every good clip it finds, not only the best 4.",
   "All of them stay in one place above your timelines, from all your recordings, also after you close the app. Press a kind (😂 Funny, 😱 Scary, 💥 Action) to see only those.",
   "While you drag, big tiles show 👑 MASTER, every Working Timeline and ＋ New timeline. Let go on one and your clip is there. The timelines also scroll by themselves at their edge.",
@@ -160,8 +164,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.56.0/Pancake-Blur-7.56.0-update.zip",
-  "size": 7894868,
-  "sha256": "05f2937fe6ebdeb34623444ef9d05bacff003e71aa38567dc8c08a4cd5637086"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.57.0/Pancake-Blur-7.57.0-update.zip",
+  "size": 7911378,
+  "sha256": "6ecd68875be836a211ed7dddca6920436c0c87901ba42f0a0372908f9d1303ce"
  }
 }
