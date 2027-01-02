@@ -1,9 +1,15 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.51.0",
+ "version": "7.52.0",
  "date": "2027-01-02",
  "notes": [
+  "7.52: ⇄ PhotoCraft, back and forth. Click a clip, layer, picture, shape or sticker and press ⇄ PhotoCraft (Alt + J). It opens in the free PhotoCraft photo editor.",
+  "Save there with Ctrl + S and it is a new layer on top of your timeline, right where you left off. What you started from is kept.",
+  "Press ⇄ on that new layer and all your PhotoCraft layers are still there. Save again and the same layer changes here. Ctrl + Z takes it back.",
+  "Movie titles: press ⇄ Title in PhotoCraft in the Text tab (Alt + Shift + J). You see your video as a guide, and your title comes back as a see-through layer on top.",
+  "On a video clip: what you paint lies over the whole clip, colour layers and masks work on every frame. 📷 This frame gives you the finished picture as a still.",
+  "No PhotoCraft yet? You are asked first, then it comes from its own page. You are told when a newer one is out. New tour, lesson and star skill (Time machine).",
   "7.51: 🎯 One key to a clip or a cut. Point at a clip and press Z: it fills the timeline. Right on a cut, Z shows it frame by frame. Z again goes back.",
   "Pick several clips first and Z shows them all. Shift + Z goes to the nearest cut, ↑ and ↓ go from cut to cut and stay close.",
   "The same on MASTER, layers, added sounds and your Working Timelines. Two buttons beside Fit: 🔍 Clip and 🔍 Cut.",
@@ -135,8 +141,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.51.0/Pancake-Blur-7.51.0-update.zip",
-  "size": 7644429,
-  "sha256": "89ea1c31fa019a78a376147f5cee7892188ed69c61bb793bb1396d1e757ab20f"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.52.0/Pancake-Blur-7.52.0-update.zip",
+  "size": 7728583,
+  "sha256": "b4ec1b17319b77bf91eab050e5d3e1d69eded0ee2ab9104555612bb8922a4894"
  }
 }
