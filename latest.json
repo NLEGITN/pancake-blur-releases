@@ -1,9 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.53.0",
+ "version": "7.54.0",
  "date": "2027-01-02",
  "notes": [
+  "7.54: 🎞 Paint frame by frame, very fast. Press Ctrl+Alt+J, paint in PhotoCraft, press Alt+→: it is saved onto that frame and the next frame opens in the same window. Alt+← goes back, Alt+J comes back to Pancake Blur.",
+  "Your last painting shows through faintly. You choose how many frames a painting lasts. All of them lie in one tidy row, hundreds are fine.",
+  "⇄ PhotoCraft is much faster both ways: the next picture is made ready while you look at it, and PhotoCraft stays open.",
+  "▭ Only the middle (🥞 Layers menu): paint on just the sharp middle clip, and the blurred top and bottom follow by themselves, also when you move the layer or change the blur.",
+  "For layers, pictures and shapes you already have: right-click → ▭ Show in top and bottom too. New tours, lessons and star skills.",
   "7.53: Paint on your movie in PhotoCraft. Stop where you want to paint and press ⇄ PhotoCraft (Alt + J). The bottom layer is your movie, named DELETE. On top is an empty layer named edit, ready to paint on.",
   "Add as many layers as you like, delete DELETE, press Ctrl + S: it all comes back as one see-through layer on top, right where you left off. Forgot to delete it? It never comes along.",
   "The first time a 🎓 Guide shows every step, one at a time. Turn it on and off in the 🥞 Layers menu.",
@@ -147,8 +152,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.53.0/Pancake-Blur-7.53.0-update.zip",
-  "size": 7797959,
-  "sha256": "6d640db95417dd800edcb2a5c95145b60260100f55df338c1db563c8b76c4ae3"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.54.0/Pancake-Blur-7.54.0-update.zip",
+  "size": 7862997,
+  "sha256": "37aef6d03765570e1fab1f49987e68d459ea4b4c3ad203dce835e51468a079be"
  }
 }
