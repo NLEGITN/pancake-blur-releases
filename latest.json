@@ -1,9 +1,32 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.45.0",
- "date": "2026-12-31",
+ "version": "7.50.0",
+ "date": "2027-01-02",
  "notes": [
+  "7.50: 🖌 Mask brushes like in Photoshop. Click a clip, press 🖌 Mask, pick a brush and paint away what should not show.",
+  "13 brushes: soft, hard, air, ink, chalk, torn paper, splatter, spray, comic dots, ink lines, water, smoke and pixels. ＋ makes your own brush from any picture.",
+  "📷 Render in the same window makes a big, sharp picture of the frame, up to 8K. What you see is what you get.",
+  "Masks are now as fine as your recording, and clips with a still mask save faster.",
+  "New tour, lesson and star reward (🪞 Mirror brush paints both sides at once).",
+  "7.49: 🥞 Fifty clips over and fifty under, or more. Tall stacks under the gameplay now play and save like the ones over it, and the 🥞 Layers panel shows them all in one list with the gameplay in between.",
+  "🔍 Zoom almost without an end: hold Ctrl and turn the wheel, in until one frame fills the timeline, out until hours fit. What is under the mouse stays there.",
+  "Ctrl + wheel over the row names makes the rows thinner or taller. Press Fit twice to see every layer at once, once more for the normal size.",
+  "Very long projects scroll and zoom much faster, and the ⏱ time-left button is back on the top bar.",
+  "New tour, lesson and star skill (🔬 Deep dive: double-click the purple time bar to jump to single frames).",
+  "7.48: 🗂 Fewer buttons. Your everyday tools stay in view, the rest sits in a few menus: ✂ More edits, 🥞 Layers, ⏱ Speed, 🎨 Effects, 👁 View. All keys work as before.",
+  "📌 beside a tool keeps it on the bar for good. Press it again to put it back.",
+  "Simple (at the top) is really simple now: only what a normal video needs, bigger pictures, empty tracks fold away. Pro brings everything back.",
+  "Doubled buttons are gone, and it is calm under the preview. New tour, lesson step and star skill (Favourites).",
+  "7.47: 🎬 New video from recording shows your clips right above your timelines. The first ones come in after a few seconds, while it is still looking for more.",
+  "Rest the mouse on a clip to watch it, click to hear it. Drag the good ones onto any Working Timeline or the 👑 MASTER. Ctrl+click takes several at once.",
+  "＋ puts a clip at the end of the MASTER, ✂ trims it, ✕ throws it out. A green ✓ shows what you already used.",
+  "⚡ Searching a recording is much faster, most of all after you taught it with 🚚, 👍 or 👎.",
+  "7.46: ⬆⬇ Put a cut clip over or under any other clip. Cut a piece, then drag it up onto Layers or down onto the new ⬇ Under row. Stack as many as you like.",
+  "One press does it too: ⬆ Over and ⬇ Under appear next to the picked clip. Keys: Alt + ↑ and Alt + ↓.",
+  "Striped means hidden by the clip above. Click it: ◐ See through mixes both clips, ✂ Cut out keeps only a part of the top clip.",
+  "The Layers panel shows the clips over and under the gameplay, drag them across. Saved videos match the preview.",
+  "New tour, lesson and star skill (X-ray). Multi-edit, Camera rig, Keyframes, Circle and FX are back on the MASTER bar.",
   "7.45: 🖥 Room for the picture. On a wide screen the preview, the Media panel and the right-hand panel use the full height. One tick in ⤢ Layout (Tall panels) goes back to your old layout.",
   "On ordinary screens the preview sits next to its buttons, so you always see it.",
   "Scrubbing and playing draw less and run smoother, most of all with several layers.",
@@ -107,8 +130,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.45.0/Pancake-Blur-7.45.0-update.zip",
-  "size": 7475431,
-  "sha256": "b107cdbbb0ffc914d731d1a2d584635571cf76dfb49065a0c2787ae0240268b3"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.50.0/Pancake-Blur-7.50.0-update.zip",
+  "size": 7622774,
+  "sha256": "2c2c1a7fb06ed366a73b83d52cb20708d8f0525a343d4724f7f1468c4cb6789a"
  }
 }
