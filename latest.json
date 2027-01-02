@@ -1,9 +1,14 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.55.0",
+ "version": "7.56.0",
  "date": "2027-01-02",
  "notes": [
+  "7.56: 🎬 Every found clip, one drag away. Find my clips now shows every good clip it finds, not only the best 4.",
+  "All of them stay in one place above your timelines, from all your recordings, also after you close the app. Press a kind (😂 Funny, 😱 Scary, 💥 Action) to see only those.",
+  "While you drag, big tiles show 👑 MASTER, every Working Timeline and ＋ New timeline. Let go on one and your clip is there. The timelines also scroll by themselves at their edge.",
+  "You can drag clips straight out of the big Find my clips window too. Esc = never mind.",
+  "😂 Funny clips need one free download, once. The button is right above the clips, and it searches again by itself when it is ready.",
   "7.55: 🔍 Zoomed in stays zoomed in. Zoom in on a spot in the preview, press ⇄, and PhotoCraft opens zoomed in on exactly that spot.",
   "Frame by frame keeps your zoom from one frame to the next, also the zoom you make in PhotoCraft.",
   "Fixed: frame by frame could skip the first frame by itself.",
@@ -155,8 +160,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.55.0/Pancake-Blur-7.55.0-update.zip",
-  "size": 7869282,
-  "sha256": "bad7190d7c4dd1ae4ec0dbfd47731b6d94bf2fa848c11a6c000841fc6c37c79f"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.56.0/Pancake-Blur-7.56.0-update.zip",
+  "size": 7894868,
+  "sha256": "05f2937fe6ebdeb34623444ef9d05bacff003e71aa38567dc8c08a4cd5637086"
  }
 }
