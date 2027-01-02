@@ -1,9 +1,15 @@
 {
  "app": "PancakeBlur",
  "name": "Pancake Blur",
- "version": "7.52.0",
+ "version": "7.53.0",
  "date": "2027-01-02",
  "notes": [
+  "7.53: Paint on your movie in PhotoCraft. Stop where you want to paint and press ⇄ PhotoCraft (Alt + J). The bottom layer is your movie, named DELETE. On top is an empty layer named edit, ready to paint on.",
+  "Add as many layers as you like, delete DELETE, press Ctrl + S: it all comes back as one see-through layer on top, right where you left off. Forgot to delete it? It never comes along.",
+  "The first time a 🎓 Guide shows every step, one at a time. Turn it on and off in the 🥞 Layers menu.",
+  "Pancake Blur goes grey while your picture is in PhotoCraft. ✋ Keep editing here (or Esc) ends that.",
+  "Paint layers are very small files now, and a hundred of them play smoothly. Ctrl + E turns the picked ones into one layer, right-click → Unmerge gives them back.",
+  "What ⇄ did before (the picked clip or picture itself) is now ⇄ Only this layer (Alt + Shift + J). New tour, lessons and star skill (Whole video).",
   "7.52: ⇄ PhotoCraft, back and forth. Click a clip, layer, picture, shape or sticker and press ⇄ PhotoCraft (Alt + J). It opens in the free PhotoCraft photo editor.",
   "Save there with Ctrl + S and it is a new layer on top of your timeline, right where you left off. What you started from is kept.",
   "Press ⇄ on that new layer and all your PhotoCraft layers are still there. Save again and the same layer changes here. Ctrl + Z takes it back.",
@@ -141,8 +147,8 @@
   "shell": "658fad82bcf7789f"
  },
  "update": {
-  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.52.0/Pancake-Blur-7.52.0-update.zip",
-  "size": 7728583,
-  "sha256": "b4ec1b17319b77bf91eab050e5d3e1d69eded0ee2ab9104555612bb8922a4894"
+  "url": "https://raw.githubusercontent.com/NLEGITN/pancake-blur-releases/main/7.53.0/Pancake-Blur-7.53.0-update.zip",
+  "size": 7797959,
+  "sha256": "6d640db95417dd800edcb2a5c95145b60260100f55df338c1db563c8b76c4ae3"
  }
 }
